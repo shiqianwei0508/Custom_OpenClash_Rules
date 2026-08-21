@@ -4,6 +4,17 @@
 # 强制直连域名列表，来自个人收集
 # 此规则文件中的域名会定期 PR 至 Geosite 数据库，并删除已被 Geosite 收录的域名，因此请在支持 Geosite 的软件（如 OpenClash）中使用。
 
+# 飞渡 相关
+DOMAIN-SUFFIX,gbim.vip
+DOMAIN-SUFFIX,gbim360.cn
+DOMAIN-SUFFIX,gbim360.com
+DOMAIN-SUFFIX,freedoonline.com
+DOMAIN-SUFFIX,freedoonline.cn
+DOMAIN-SUFFIX,freedo3d.com
+
+# 个人相关
+DOMAIN-SUFFIX,dayuanzi.fun
+
 
 # ImmortalWrt 相关
 DOMAIN-SUFFIX,immortalwrt.org
